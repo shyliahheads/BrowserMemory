@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A JavaScript experiment exploring browser localStorage, JSON, and persistent data.">
+    <meta name="author" content="Shyliah Heads">
+
+    <title>Browser Memory | Local Storage Lab</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Browser Memory</h1>
+        <p>Discover how JavaScript remembers information.</p>
+    </header>
+
+    <main>
+        <section class="memory-card">
+            <h2>My Mythical Creature</h2>
+
+            <p>
+                Enter your favorite mythical creature and give it
+                a special power level.
+            </p>
+
+            <form id="creature-form">
+                <div class="form-group">
+                    <label for="creature-name">Creature Name:</label>
+                    <input
+                        type="text"
+                        id="creature-name"
+                        placeholder="Example: Dragon"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="power-level">Power Level:</label>
+                    <input
+                        type="number"
+                        id="power-level"
+                        min="1"
+                        max="100"
+                        placeholder="Example: 85"
+                        required
+                    >
+                </div>
+
+                <div class="button-group">
+                    <button type="button" id="save-button">Save</button>
+                    <button type="button" id="load-button">Load</button>
+                    <button type="button" id="clear-button">Clear</button>
+                </div>
+            </form>
+
+            <div class="message-area">
+                <h3>Memory Status</h3>
+                <p id="message" role="status" aria-live="polite">
+                    No creature has been loaded yet.
+                </p>
+            </div>
+
+            <div class="restored-data">
+                <h3>Restored Creature</h3>
+                <p id="display-name">Creature: None</p>
+                <p id="display-power">Power Level: None</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>DEV 109 | JavaScript LocalStorage Discovery Lab</p>
+        <p>Build it. Refresh it. Inspect it. Explain what happened.</p>
+    </footer>
+
+</body>
+</html>
