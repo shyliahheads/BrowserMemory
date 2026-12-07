@@ -1,0 +1,183 @@
+
+/* ------------------------------
+   GENERAL PAGE STYLING
+--------------------------------*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f0fa;
+    color: #29243a;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ------------------------------
+   HEADER
+--------------------------------*/
+
+header {
+    background-color: #44336b;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 2.4rem;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #e3dcf5;
+}
+
+/* ------------------------------
+   MAIN CONTENT
+--------------------------------*/
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px 20px;
+}
+
+.memory-card {
+    background-color: white;
+    width: 100%;
+    max-width: 550px;
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
+}
+
+.memory-card h2 {
+    color: #44336b;
+    margin-bottom: 12px;
+}
+
+.memory-card > p {
+    margin-bottom: 25px;
+}
+
+/* ------------------------------
+   FORM INPUTS
+--------------------------------*/
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #c9c2d9;
+    border-radius: 7px;
+    font-size: 1rem;
+}
+
+input:focus {
+    outline: 2px solid #8066bb;
+    border-color: #8066bb;
+}
+
+/* ------------------------------
+   BUTTONS
+--------------------------------*/
+
+.button-group {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+button {
+    flex: 1;
+    min-width: 90px;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 7px;
+    background-color: #604b91;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #44336b;
+}
+
+button:focus-visible {
+    outline: 3px solid #d1a94d;
+    outline-offset: 3px;
+}
+
+/* ------------------------------
+   MESSAGE AND RESTORED DATA
+--------------------------------*/
+
+.message-area,
+.restored-data {
+    background-color: #f3f0fa;
+    padding: 18px;
+    border-radius: 8px;
+    margin-top: 25px;
+}
+
+.message-area h3,
+.restored-data h3 {
+    color: #44336b;
+    margin-bottom: 8px;
+}
+
+.restored-data p {
+    margin-top: 5px;
+    overflow-wrap: anywhere;
+}
+
+/* ------------------------------
+   FOOTER
+--------------------------------*/
+
+footer {
+    background-color: #29243a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9rem;
+}
+
+/* ------------------------------
+   RESPONSIVE DESIGN
+--------------------------------*/
+
+@media (max-width: 480px) {
+    .memory-card {
+        padding: 22px;
+    }
+
+    header h1 {
+        font-size: 1.9rem;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+}
